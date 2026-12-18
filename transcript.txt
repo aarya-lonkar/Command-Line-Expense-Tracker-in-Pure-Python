@@ -1,0 +1,126 @@
+Expense Tracker
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-13-01
+  ! 2025-13-01 is not a real calendar date.
+  Date (YYYY-MM-DD): 2025-01-03
+  Amount: -5
+  ! Amount must be greater than zero.
+  Amount: abc
+  ! Amount must be a number such as 12.50.
+  Amount: 12.50
+  Category: food
+  Note: 
+  ! Note cannot be empty.
+  Note: Lunch with team
+  Added: 2025-01-03 12.50 food - Lunch with team
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-01-05
+  Amount: 45
+  Category: transport
+  Note: Monthly bus pass
+  Added: 2025-01-05 45.00 transport - Monthly bus pass
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-01-12
+  Amount: 89.99
+  Category: Shopping
+  Note: Running shoes
+  Added: 2025-01-12 89.99 shopping - Running shoes
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-01-20
+  Amount: 23.75
+  Category: food
+  Note: Groceries
+  Added: 2025-01-20 23.75 food - Groceries
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-02-02
+  Amount: 15
+  Category: entertainment
+  Note: Movie tickets
+  Added: 2025-02-02 15.00 entertainment - Movie tickets
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-02-07
+  Amount: 60.25
+  Category: food
+  Note: Dinner out
+  Added: 2025-02-07 60.25 food - Dinner out
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-02-14
+  Amount: 32
+  Category: entertainment
+  Note: Board game night
+  Added: 2025-02-14 32.00 entertainment - Board game night
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-02-20
+  Amount: 18.40
+  Category: transport
+  Note: Taxi to airport
+  Added: 2025-02-20 18.40 transport - Taxi to airport
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-03-01
+  Amount: 120
+  Category: utilities
+  Note: Electricity bill
+  Added: 2025-03-01 120.00 utilities - Electricity bill
+
+Command (add, list, summary, search, quit): add
+  Date (YYYY-MM-DD): 2025-03-04
+  Amount: 9.99
+  Category: food
+  Note: Coffee beans
+  Added: 2025-03-04 9.99 food - Coffee beans
+
+Command (add, list, summary, search, quit): list
+ #  Date        Category       Amount  Note
+--  ----------  -------------  ------  ----------------
+ 1  2025-01-03  food            12.50  Lunch with team
+ 2  2025-01-05  transport       45.00  Monthly bus pass
+ 3  2025-01-12  shopping        89.99  Running shoes
+ 4  2025-01-20  food            23.75  Groceries
+ 5  2025-02-02  entertainment   15.00  Movie tickets
+ 6  2025-02-07  food            60.25  Dinner out
+ 7  2025-02-14  entertainment   32.00  Board game night
+ 8  2025-02-20  transport       18.40  Taxi to airport
+ 9  2025-03-01  utilities      120.00  Electricity bill
+10  2025-03-04  food             9.99  Coffee beans
+--  ----------  -------------  ------  ----------------
+                TOTAL          426.88
+
+Command (add, list, summary, search, quit): summary
+By category
+  utilities      120.00
+  food           106.49
+  shopping        89.99
+  transport       63.40
+  entertainment   47.00
+
+By month
+  2025-01  171.24
+  2025-03  129.99
+  2025-02  125.65
+
+Command (add, list, summary, search, quit): search
+  Keyword: DINNER
+#  Date        Category  Amount  Note
+-  ----------  --------  ------  ----------
+1  2025-02-07  food       60.25  Dinner out
+-  ----------  --------  ------  ----------
+               TOTAL      60.25
+
+Command (add, list, summary, search, quit): search
+  Keyword: xyz
+No expenses with a note containing 'xyz'.
+
+Command (add, list, summary, search, quit): dance
+Unknown command 'dance'. Choose add, list, summary, search or quit.
+
+Command (add, list, summary, search, quit): quit
+Goodbye!
